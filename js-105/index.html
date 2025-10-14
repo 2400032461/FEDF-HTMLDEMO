@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Constitution Awareness Platform</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    :root {
+      --primary: #002147;
+      --secondary: #0050a0;
+      --accent: #ff6f00;
+      --light: #f4f4f9;
+      --dark: #333;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--dark);
+      line-height: 1.5;
+      font-size: 14px;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 12px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      margin-bottom: 5px;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 8px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      background: #e8f1ff;
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 0.9rem;
+      margin: 0 auto 15px;
+      max-width: 600px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 15px;
+      background: var(--primary);
+      color: #fff;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .btn:hover {
+      background: var(--secondary);
+    }
+
+    .features {
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    .features h2 {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 8px;
+      font-size: 1rem;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Promote Awareness of the Indian Constitution</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Signup</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Learn, Engage & Explore the Indian Constitution</h2>
+    <p>Understand your rights, duties, and the framework of the Constitution with interactive tools and easy-to-follow resources.</p>
+    <a href="educational-hub.html" class="btn">Explore the Hub</a>
+  </section>
+
+  <section class="features">
+    <h2>Platform Roles</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Admin</h3>
+        <p>Oversee content, manage users, and ensure accuracy of information.</p>
+      </div>
+      <div class="card">
+        <h3>Educator</h3>
+        <p>Create lessons, conduct sessions, and share insights on constitutional topics.</p>
+      </div>
+      <div class="card">
+        <h3>Citizen</h3>
+        <p>Explore content, join discussions, and test knowledge through quizzes.</p>
+      </div>
+      <div class="card">
+        <h3>Legal Expert</h3>
+        <p>Provide guidance, case studies, and updates on constitutional matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Constitution Awareness Platform. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
