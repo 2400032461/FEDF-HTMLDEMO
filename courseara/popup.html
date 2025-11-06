@@ -1,0 +1,54 @@
+<!-- Popup Modal -->
+<div id="popup" style="
+  display:none;
+  position:fixed;
+  top:0; left:0; right:0; bottom:0;
+  background:rgba(0,0,0,0.5);
+  justify-content:center;
+  align-items:center;
+">
+  <div style="
+    background:#fff;
+    padding:20px 30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+  ">
+    <p id="popup-message">Thank you for leaving a recommendation!</p>
+    <button onclick="closePopup()" style="
+      margin-top:15px;
+      padding:8px 15px;
+      border:none;
+      border-radius:5px;
+      background:#007BFF;
+      color:white;
+      cursor:pointer;
+    ">OK</button>
+  </div>
+</div>
+
+<script>
+  function addRecommendation() {
+    let recText = document.getElementById("newRec").value;
+    if (recText.trim() !== "") {
+      let newDiv = document.createElement("div");
+      newDiv.className = "recommendation";
+      newDiv.innerText = `"${recText}"`;
+
+      // Add at top
+      let recList = document.getElementById("rec-list");
+      recList.insertBefore(newDiv, recList.firstChild);
+
+      document.getElementById("newRec").value = "";
+
+      // Show popup
+      document.getElementById("popup").style.display = "flex";
+    } else {
+      alert("⚠️ Please enter a recommendation before submitting.");
+    }
+  }
+
+  function closePopup() {
+    document.getElementById("popup").style.display = "none";
+  }
+</script>

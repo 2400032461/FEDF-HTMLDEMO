@@ -1,0 +1,43 @@
+<!-- Recommendations -->
+<section id="recommendations">
+  <h2>Recommendations</h2>
+  <div id="rec-list">
+    <div class="recommendation">
+      "Hardworking student with strong coding skills. Shows creativity in projects."
+    </div>
+    <div class="recommendation">
+      "Excellent teamwork and problem-solving abilities. Always eager to learn."
+    </div>
+    <div class="recommendation">
+      "Delivers quality work and demonstrates great attention to detail."
+    </div>
+  </div>
+
+  <!-- New Recommendation Form -->
+  <div id="rec-form">
+    <h3>Add a Recommendation</h3>
+    <textarea id="newRec" placeholder="Write your recommendation here..."></textarea>
+    <br>
+    <button onclick="addRecommendation()">Submit</button>
+  </div>
+</section>
+
+<script>
+  function addRecommendation() {
+    let recText = document.getElementById("newRec").value;
+    if (recText.trim() !== "") {
+      let newDiv = document.createElement("div");
+      newDiv.className = "recommendation";
+      newDiv.innerText = `"${recText}"`;
+
+      // Add new recommendation at the TOP
+      let recList = document.getElementById("rec-list");
+      recList.insertBefore(newDiv, recList.firstChild);
+
+      document.getElementById("newRec").value = ""; // clear text area
+      alert("✅ Recommendation added successfully!");
+    } else {
+      alert("⚠️ Please enter a recommendation before submitting.");
+    }
+  }
+</script>

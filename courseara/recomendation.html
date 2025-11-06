@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    /* Navbar */
+    nav {
+      background-color: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    nav a:hover {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+    section {
+      padding: 30px;
+    }
+    /* About */
+    #about img {
+      width: 150px;
+      border-radius: 50%;
+    }
+    /* Skills */
+    .skills {
+      display: flex;
+      gap: 20px;
+    }
+    .skill {
+      text-align: center;
+    }
+    .skill img {
+      width: 50px;
+      display: block;
+      margin: auto;
+    }
+    /* Projects */
+    .project {
+      border: 1px solid #ccc;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    /* Recommendations */
+    .recommendation {
+      background-color: #f0f0f0;
+      margin: 10px 0;
+      padding: 15px;
+      border-left: 5px solid #007BFF;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Project Details</a>
+    <a href="#skills">Skills</a>
+    <a href="#recommendations">Recommendations</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="profile.jpg" alt="My Profile Picture">
+    <h3>GUNTUPALLY BHANUSRI</h3>
+    <p>I am a learner passionate about web development, coding, and creating innovative solutions. I enjoy building projects that solve real-world problems.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <img src="https://img.icons8.com/color/48/html-5.png" alt="HTML">
+        <p>HTML</p>
+      </div>
+      <div class="skill">
+        <img src="https://img.icons8.com/color/48/css3.png" alt="CSS">
+        <p>CSS</p>
+      </div>
+      <div class="skill">
+        <img src="https://img.icons8.com/color/48/javascript.png" alt="JavaScript">
+        <p>JavaScript</p>
+      </div>
+      <div class="skill">
+        <img src="https://img.icons8.com/color/48/python.png" alt="Python">
+        <p>Python</p>
+      </div>
+      <div class="skill">
+        <img src="https://img.icons8.com/color/48/react-native.png" alt="React">
+        <p>React</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project">
+      <h3>Smart Street Lighting</h3>
+      <p>An IoT-based system that automatically adjusts lighting to save energy.</p>
+    </div>
+    <div class="project">
+      <h3>AI Timetable Generator</h3>
+      <p>A web app that generates conflict-free timetables using AI/ML algorithms.</p>
+    </div>
+    <div class="project">
+      <h3>Agriculture Monitoring</h3>
+      <p>A system to monitor soil moisture and crop health using sensors.</p>
+    </div>
+  </section>
+
+  <!-- Recommendations -->
+  <section id="recommendations">
+    <h2>Recommendations</h2>
+    <div class="recommendation">
+      "Hardworking student with strong coding skills. Shows creativity in projects."
+    </div>
+    <div class="recommendation">
+      "Excellent teamwork and problem-solving abilities. Always eager to learn."
+    </div>
+    <div class="recommendation">
+      "Delivers quality work and demonstrates great attention to detail."
+    </div>
+  </section>
+
+</body>
+</html>

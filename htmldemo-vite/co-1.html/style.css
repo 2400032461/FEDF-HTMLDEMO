@@ -1,0 +1,21 @@
+ body
+        {
+            background-color: rgb(105, 128, 0);
+            font-size: 20px;
+            display: inline-block;
+
+        }
+        div
+        {
+            background-color: aquamarine;
+        
+            padding: 10px;
+            font-style: italic;
+            margin:10px;
+        }
+        h1
+        {
+            colour: blue;
+            font-style: italic;
+
+        }
